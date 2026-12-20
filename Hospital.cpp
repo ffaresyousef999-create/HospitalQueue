@@ -165,6 +165,7 @@ bool readDepartments(std::ifstream& in, std::vector<Department*>& loaded, int& n
     return true;
 }
 
+// fares ahmed 2504371 
 bool Hospital::load(std::string file) {
     std::ifstream in(file);
     if (in.fail()) {
