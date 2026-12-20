@@ -14,6 +14,7 @@ ID3D11DeviceContext* context = nullptr;
 IDXGISwapChain* swapChain = nullptr;
 ID3D11RenderTargetView* target = nullptr;
 
+// fares ahmed 2504371 
 void createTarget() {
     ID3D11Texture2D* backPicture = nullptr;
     HRESULT result = swapChain->GetBuffer(0, IID_PPV_ARGS(&backPicture));
