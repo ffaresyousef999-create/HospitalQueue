@@ -46,6 +46,7 @@ public:
     void removePatient(int dept, int arrival);
     int mergeDepartments(int into, int from, MergeWatcher<Patient>* watcher);
 
+// fares ahmed 2504371 
     bool save(std::string file) const;
     bool load(std::string file);
     void loadSample();
