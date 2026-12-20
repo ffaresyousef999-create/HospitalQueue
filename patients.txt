@@ -1,0 +1,12 @@
+"ER" 0
+"Cardiology" 3
+  7 "Karim" 55 "Irregular heartbeat" 3
+  11 "Tarek" 70 "Heart attack" 4
+  2 "Mona" 61 "Chest pain" 5
+"Pediatrics" 6
+  9 "Ziad" 3 "Trouble breathing" 1
+  4 "Yusuf" 6 "High fever" 2
+  10 "Salma" 11 "Stomach pain" 3
+  14 "Laila" 5 "Persistent cough" 3
+  6 "Hana" 9 "Earache" 4
+  12 "Omar" 8 "Rash" 5
